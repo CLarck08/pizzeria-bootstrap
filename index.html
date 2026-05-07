@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Enlace para bootsrap CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria sensei</title>
+
+</head>
+
+<body>
+
+
+
+    <!-- Nav de bootstrap -->
+    <nav class="navbar navbar-expand-lg bg-danger navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Pizzeria sensei</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carrusel bootstrap -->
+    <!-- Cambiar ID para  que no se confunda el programa con otro carrusel-->
+    <div id="slider1" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#slider1" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#slider1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#slider1" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/el sensei.jpg" class="d-block w-100" alt="..." style="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>Pizza del sensei</h5>
+                    <p>Esta es la especialidad de la casa hecho por nuestro famoso sensei Emerson</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/pizza.jpg" class="d-block w-100" alt="..." style="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>Pizza de queso</h5>
+                    <p>Deliciosa pizza con queso proveniente de Italia y servido con nuestra salsa especial</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/margarita.avif" class="d-block w-100" alt="..." style="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>Pizza margarita</h5>
+                    <p>Con hojas 100% naturales cultivadas por el sensei </p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#slider1" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#slider1" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+    <!-- Banner -->
+    <section class="container">
+        <div class="row">
+
+            <div class="col-md-3 col-lg-6">
+                <!-- EL col-md-3 es para la cantidad de columnas -->
+                <!-- el col-lg-6 se refiere a la medida de la pantalla con el lg y cuando sea de ese tamaño va a tener 6 columnas en lugar de 3 -->
+                <h1>Bloque 1 </h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad fugit commodi numquam repellat similique
+                    veritatis alias tempore perferendis aut omnis. Nobis assumenda aspernatur modi magni aut veniam
+                    eaque tenetur porro!
+                    Cupiditate ullam itaque, quis beatae ipsam rem aliquam consectetur atque voluptatibus minus
+                    molestias fugiat aliquid veniam ut amet officiis quam alias iure. Enim dignissimos nemo dolorum,
+                    animi eum cupiditate tenetur.</p>
+            </div>
+
+            <div class="col-md-9">
+                <h1>Bloque 2 </h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad fugit commodi numquam repellat similique
+                    veritatis alias tempore perferendis aut omnis. Nobis assumenda aspernatur modi magni aut veniam
+                    eaque tenetur porro!
+                    Cupiditate ullam itaque, quis beatae ipsam rem aliquam consectetur atque voluptatibus minus
+                    molestias fugiat aliquid veniam ut amet officiis quam alias iure. Enim dignissimos nemo dolorum,
+                    animi eum cupiditate tenetur.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Hero -->
+
+    <section class="container my-4">
+        <!-- usar container cada vez que se quiere usar una columna -->
+        <div class="row align-items-center">
+            <!-- cada row tiene 12 columnas -->
+            <div class="col-md-6">
+                <h2>
+                    Bienvenidos
+                </h2>
+                <p class="lead text-secondary">Descubre las maravillas de la gastronomia que nuestro sensei nos ha traido</p>
+                <!-- para ponerlo de un color distinto, mas palido y parece otra fuente tambien -->
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui exercitationem quidem velit, excepturi minima odio eos nihil veniam consequuntur. Totam cumque ad magnam expedita aliquam ullam sed laborum veritatis nemo?</p>
+
+                <div class="d-flex gap-2 flex-wrap">
+                        <!-- Activamos el flex direction -->
+
+                        <a href="#" class="btn btn-danger">Ver nuestro menu</a>
+                        <!-- la clase btn es para crear un button, el btn-danger para el color -->
+                        <a href="#" class="btn btn-secondary">Contacto</a>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+                <img src="img/sardina.avif" alt="" class="img-fluid rounded">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- tarjetas -->
+<section class="container my-4 bg.light"> 
+<div class="row">
+    <div class="col-lg-3">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-lg-3">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-lg-3">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-lg-3">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-lg-3 my-4">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+    <div class="col-lg-3 my-4">
+        <article class="card">
+            <img src="img/el sensei.jpg" alt="" class="car-img-top">
+            <div class="card-body">
+<!-- antes de meter texto poner card-body -->
+                <h3> Pizza sensei</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia nobis a ipsa hic atque veniam, ullam, nesciunt quod earum perferendis corporis molestiae enim aspernatur laboriosam illo, consequuntur sequi similique vero?</p>
+            </div>
+        </article>
+    </div>
+</div>
+</section>
+
+<!-- footer -->
+<footer class="navbar bg-success py-3 mt-3">
+    <!-- mt es margin top -->
+<p class="text-white mx-auto">
+&copy; 2026 Pizzeria sensei. 20220114 Christopher Lara 
+</p>
+
+</footer>
+
+
+    <!-- Bootstrap JS, va en el body al final, pero siempre en el body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
